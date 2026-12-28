@@ -6,6 +6,14 @@ Built with FastAPI (async Python), React + TypeScript, PostgreSQL, and Redis. In
 
 ---
 
+## Launch video
+
+[![RideFlux launch video poster](docs/launch.jpg)](https://github.com/amantibrewal310/RideFlux/releases/download/launch-video/RideFlux-launch.mp4)
+
+[One ride across Bengaluru, from request to paid, in 23 seconds.](https://github.com/amantibrewal310/RideFlux/releases/download/launch-video/RideFlux-launch.mp4)
+The screens are recreated from this repo's code with placeholder data. Music is "Happy Beats /
+Business Moves Vol. 12" by Sascha Ende ([ende.app](https://ende.app/en)), CC BY 4.0. Map © OpenStreetMap contributors.
+
 ## Architecture
 
 ```
